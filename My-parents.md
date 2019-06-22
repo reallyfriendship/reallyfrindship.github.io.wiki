@@ -1,12 +1,5 @@
 
-<!DOCTYPE html>
-<html>
-    <head>
-        <meta charset="utf-8">
-        <title>HTML basics</title>
-       
-    </head>
-    <body>
+
   <h1>My parent </h1>
   
   <h2>I'm there to be your first friend</h2>
