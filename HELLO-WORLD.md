@@ -1,0 +1,1 @@
+https://github.com/reallyfriendship/reallyfrindship.github.io.wiki.git
